@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IT World Applications</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --bg:#0b1120;
+  --card:#111827;
+  --border:#1f2937;
+  --text:#ffffff;
+  --muted:#94a3b8;
+  --accent:#fbbf24;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:var(--bg);
+color:var(--text);
+}
+
+.container{
+width:min(1200px,92%);
+margin:auto;
+}
+
+nav{
+position:sticky;
+top:0;
+z-index:100;
+background:rgba(11,17,32,.9);
+backdrop-filter:blur(12px);
+border-bottom:1px solid rgba(255,255,255,.06);
+}
+
+.nav-inner{
+display:flex;
+align-items:center;
+justify-content:space-between;
+height:70px;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-weight:700;
+}
+
+.logo img{
+width:42px;
+height:42px;
+border-radius:12px;
+object-fit:cover;
+}
+
+.menu{
+display:flex;
+gap:28px;
+}
+
+.menu a{
+color:#fff;
+text-decoration:none;
+font-size:14px;
+opacity:.85;
+}
+
+.menu a:hover{
+opacity:1;
+}
+
+.lang-btn{
+background:none;
+border:1px solid rgba(255,255,255,.15);
+color:#fff;
+padding:8px 15px;
+border-radius:12px;
+cursor:pointer;
+}
+
+.hero{
+padding:40px 0 80px;
+}
+
+.hero-banner{
+width:100%;
+border-radius:24px;
+overflow:hidden;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.hero-banner img{
+width:100%;
+display:block;
+}
+
+.hero-content{
+text-align:center;
+padding-top:50px;
+}
+
+.hero-content h1{
+font-size:clamp(36px,5vw,64px);
+font-weight:800;
+margin-bottom:15px;
+}
+
+.hero-content p{
+color:var(--muted);
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+.primary-btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 28px;
+background:var(--accent);
+color:#111;
+font-weight:700;
+text-decoration:none;
+border-radius:14px;
+}
+
+.section-title{
+font-size:34px;
+font-weight:800;
+margin-bottom:30px;
+}
+
+.apps{
+padding:60px 0;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:22px;
+}
+
+.card{
+background:var(--card);
+border:1px solid var(--border);
+border-radius:22px;
+padding:28px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:var(--accent);
+}
+
+.icon{
+font-size:42px;
+margin-bottom:18px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+.card p{
+color:var(--muted);
+font-size:14px;
+line-height:1.7;
+}
+
+.card a{
+display:inline-block;
+margin-top:20px;
+color:var(--accent);
+text-decoration:none;
+font-weight:600;
+}
+
+.web-card{
+margin-top:25px;
+}
+
+footer{
+margin-top:80px;
+padding:40px 0;
+border-top:1px solid rgba(255,255,255,.08);
+}
+
+.footer-content{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.footer-links{
+display:flex;
+gap:20px;
+}
+
+.footer-links a{
+text-decoration:none;
+color:var(--muted);
+}
+
+@media(max-width:768px){
+
+.menu{
+display:none;
+}
+
+.section-title{
+font-size:28px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="container nav-inner">
+
+<div class="logo">
+<img src="logo.png" alt="">
+<span>IT World Jersey</span>
+</div>
+
+<div class="menu">
+<a href="#">Home</a>
+<a href="#">Product</a>
+<a href="#">Company</a>
+<a href="#">Legal</a>
+</div>
+
+<button id="langBtn" class="lang-btn">🇦🇺 EN</button>
+
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+
+<div class="hero-banner">
+<img src="banner.jpg" alt="">
+</div>
+
+<div class="hero-content">
+
+<h1 id="title">
+IT World Applications
+</h1>
+
+<p id="subtitle">
+Download our applications for Android, iPhone, Windows, macOS, Linux and Web.
+</p>
+
+<a href="#mobile" class="primary-btn" id="cta">
+Download Now
+</a>
+
+</div>
+
+</div>
+</section>
+
+<section class="apps" id="mobile">
+
+<div class="container">
+
+<h2 class="section-title" id="mobileTitle">
+Mobile Apps
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="icon">🤖</div>
+<h3>Android</h3>
+<p>IT World Application for Android</p>
+<a href="#">Download →</a>
+</div>
+
+<div class="card">
+<div class="icon">🍎</div>
+<h3>iPhone & iPad</h3>
+<p>IT World Application for iOS devices</p>
+<a href="#">Download →</a>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="apps">
+
+<div class="container">
+
+<h2 class="section-title" id="desktopTitle">
+Desktop Apps
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="icon">🪟</div>
+<h3>Windows</h3>
+<p>IT World Application for Windows</p>
+<a href="#">Download →</a>
+</div>
+
+<div class="card">
+<div class="icon">🍏</div>
+<h3>macOS</h3>
+<p>IT World Application for macOS</p>
+<a href="#">Download →</a>
+</div>
+
+<div class="card">
+<div class="icon">🐧</div>
+<h3>Linux</h3>
+<p>IT World Application for Linux</p>
+<a href="#">Download →</a>
+</div>
+
+</div>
+
+<div class="card web-card">
+
+<div class="icon">🌐</div>
+
+<h3>Website Version</h3>
+
+<p>
+Use IT World directly from your browser without installation.
+</p>
+
+<a href="#">
+Open Website →
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="container footer-content">
+
+<div>
+<h3>IT World Jersey</h3>
+<p style="color:#94a3b8;margin-top:10px;">
+Garment Manufacturing & Jersey Printing
+</p>
+</div>
+
+<div class="footer-links">
+<a href="#">Privacy</a>
+<a href="#">Terms</a>
+<a href="#">Contact</a>
+</div>
+
+</div>
+
+</footer>
+
+<script>
+
+const langBtn=document.getElementById('langBtn');
+let mm=false;
+
+langBtn.addEventListener('click',()=>{
+
+mm=!mm;
+
+if(mm){
+
+langBtn.innerHTML='🇲🇲 MM';
+
+document.getElementById('title').innerHTML=
+'IT World Applications';
+
+document.getElementById('subtitle').innerHTML=
+'IT World Application များကို Android, iPhone, Windows, macOS, Linux နှင့် Web Version များအတွက် ရယူအသုံးပြုနိုင်ပါသည်။';
+
+document.getElementById('cta').innerHTML=
+'ရယူရန်';
+
+document.getElementById('mobileTitle').innerHTML=
+'Mobile Applications';
+
+document.getElementById('desktopTitle').innerHTML=
+'Desktop Applications';
+
+}else{
+
+langBtn.innerHTML='🇦🇺 EN';
+
+document.getElementById('title').innerHTML=
+'IT World Applications';
+
+document.getElementById('subtitle').innerHTML=
+'Download our applications for Android, iPhone, Windows, macOS, Linux and Web.';
+
+document.getElementById('cta').innerHTML=
+'Download Now';
+
+document.getElementById('mobileTitle').innerHTML=
+'Mobile Apps';
+
+document.getElementById('desktopTitle').innerHTML=
+'Desktop Apps';
+
+}
+
+});
+
+</script>
+
+</body>
+</html>
