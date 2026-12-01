@@ -262,6 +262,30 @@ padding:25px;
 .lang-btn.active{background:#fbbf24;color:#111827;font-weight:700}
 .lang-btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
 
+
+.mobile-platforms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}
+.platform-card{min-width:0;background:#111827;border:1px solid #1f2937;border-radius:24px;padding:26px}
+.platform-heading{display:flex;align-items:center;gap:15px;margin-bottom:22px}
+.platform-icon{width:54px;height:54px;flex:0 0 54px;border-radius:14px;background:#0f172a;display:grid;place-items:center;font-size:30px}
+.platform-heading h3{font-size:22px;margin-bottom:5px}
+.platform-heading p{color:#94a3b8;line-height:1.5}
+.store-list{display:grid;gap:12px}
+.store-link{display:flex;align-items:center;gap:13px;min-width:0;padding:14px;background:#0b1220;border:1px solid #273449;border-radius:14px;color:#fff;text-decoration:none;transition:border-color .2s,transform .2s}
+a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
+.store-link>span:nth-child(2){display:grid;gap:4px;min-width:0}
+.store-link strong{font-size:14px;line-height:1.35}
+.store-link small{font-size:12px;color:#94a3b8;line-height:1.4}
+.store-mark{width:38px;height:38px;flex:0 0 38px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:19px}
+.play-mark{background:#e8f5e9;color:#168447}
+.galaxy-mark{background:#142b66;color:#fff}
+.aptoide-mark{background:#ed3b45;color:#fff}
+.xiaomi-mark{background:#ff6900;color:#fff;font-size:14px}
+.apple-mark{background:#e5e7eb;color:#111827}
+.store-arrow{margin-left:auto;color:#fbbf24;font-size:18px}
+.store-link.unavailable{opacity:.78;cursor:default}
+.primary-store{border-color:#b88918;background:#171b26}
+@media(max-width:768px){.mobile-platforms{grid-template-columns:1fr}.platform-card{padding:22px}.store-link strong{font-size:13px}}
+
 </style>
 </head>
 
@@ -363,22 +387,33 @@ padding:25px;
 <span data-i18n="mobileApps">Mobile Applications</span>
 </h2>
 
-<div class="grid">
-
-<div class="card">
-<div class="icon">🤖</div>
-<h3 data-i18n="android">Android</h3>
-<p><span data-i18n="androidDescription">IT World Application for Android devices.</span></p>
-<a href="#">Download →</a>
+<div class="mobile-platforms">
+<div class="platform-card">
+<div class="platform-heading">
+<span class="platform-icon">🤖</span>
+<div><h3 data-i18n="android">Android</h3><p data-i18n="androidDescription">IT World Application for Android devices.</p></div>
 </div>
-
-<div class="card">
-<div class="icon">🍎</div>
-<h3 data-i18n="ios">iPhone & iPad</h3>
-<p><span data-i18n="iosDescription">IT World Application for iOS devices.</span></p>
-<a href="#">Download →</a>
+<div class="store-list">
+<a class="store-link primary-store" href="https://play.google.com/store/apps/details?id=com.itworldjersey.app" target="_blank" rel="noopener noreferrer">
+<span class="store-mark play-mark">▶</span><span><strong data-i18n="downloadNow">Download Now</strong><small data-i18n="websiteApk">Official website APK</small></span><span class="store-arrow">↗</span>
+</a>
+<a class="store-link" href="https://play.google.com/store/apps/details?id=com.itworldjersey.app" target="_blank" rel="noopener noreferrer">
+<span class="store-mark play-mark">▶</span><span><strong>Get it on Google Play</strong><small data-i18n="googlePlayOfficial">Official Google Play listing</small></span><span class="store-arrow">↗</span>
+</a>
+<div class="store-link unavailable"><span class="store-mark galaxy-mark">S</span><span><strong>Galaxy Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
+<div class="store-link unavailable"><span class="store-mark aptoide-mark">A</span><span><strong>Aptoide Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
+<div class="store-link unavailable"><span class="store-mark xiaomi-mark">Mi</span><span><strong>GetApps</strong><small data-i18n="xiaomiStore">Xiaomi app store · Coming soon</small></span></div>
 </div>
-
+</div>
+<div class="platform-card">
+<div class="platform-heading">
+<span class="platform-icon apple-icon">●</span>
+<div><h3 data-i18n="ios">iPhone & iPad</h3><p data-i18n="iosDescription">IT World Application for iOS devices.</p></div>
+</div>
+<div class="store-list">
+<div class="store-link unavailable app-store-link"><span class="store-mark apple-mark">●</span><span><strong>Download on the App Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
+</div>
+</div>
 </div>
 
 <br><br>
@@ -468,7 +503,7 @@ padding:25px;
       downloadApps:"Download Applications",aboutTitle:"About IT World Jersey",
       aboutDescription:"IT World Jersey provides garment manufacturing, sportswear production, custom apparel printing and digital solutions. This portal is the official download center for IT World applications.",
       email:"Email",phone:"Phone",website:"Website",mobileApps:"Mobile Applications",
-      android:"Android",androidDescription:"IT World Application for Android devices.",
+      android:"Android",androidDescription:"IT World Application for Android devices.",downloadNow:"Download Now",websiteApk:"Official website APK",googlePlayOfficial:"Official Google Play listing",comingSoon:"Coming soon",xiaomiStore:"Xiaomi app store · Coming soon",
       ios:"iPhone & iPad",iosDescription:"IT World Application for iOS devices.",
       desktopApps:"Desktop Applications",windows:"Windows",macos:"macOS",linux:"Linux",
       webApp:"Web Application",portableWeb:"Portable Web Version",
@@ -483,7 +518,7 @@ padding:25px;
       downloadApps:"အက်ပ်များ ဒေါင်းလုဒ်ရယူရန်",aboutTitle:"IT World Jersey အကြောင်း",
       aboutDescription:"IT World Jersey သည် အဝတ်အထည်ထုတ်လုပ်ခြင်း၊ အားကစားဝတ်စုံထုတ်လုပ်ခြင်း၊ စိတ်ကြိုက်အဝတ်အထည်ပုံနှိပ်ခြင်းနှင့် ဒစ်ဂျစ်တယ်ဝန်ဆောင်မှုများကို ပံ့ပိုးပေးပါသည်။ ဤစာမျက်နှာသည် IT World အက်ပ်များ၏ တရားဝင်ဒေါင်းလုဒ်စင်တာဖြစ်ပါသည်။",
       email:"အီးမေးလ်",phone:"ဖုန်း",website:"ဝဘ်ဆိုက်",mobileApps:"မိုဘိုင်းအက်ပ်များ",
-      android:"Android",androidDescription:"Android စက်များအတွက် IT World အက်ပ်။",
+      android:"Android",androidDescription:"Android စက်များအတွက် IT World အက်ပ်။",downloadNow:"ယခု ဒေါင်းလုဒ်ရယူရန်",websiteApk:"တရားဝင်ဝဘ်ဆိုက် APK",googlePlayOfficial:"တရားဝင် Google Play စာမျက်နှာ",comingSoon:"မကြာမီ ရရှိနိုင်ပါမည်",xiaomiStore:"Xiaomi အက်ပ်စတိုး · မကြာမီလာမည်",
       ios:"iPhone နှင့် iPad",iosDescription:"iOS စက်များအတွက် IT World အက်ပ်။",
       desktopApps:"ကွန်ပျူတာအက်ပ်များ",windows:"Windows",macos:"macOS",linux:"Linux",
       webApp:"ဝဘ်အက်ပ်",portableWeb:"အသုံးပြုနိုင်သော ဝဘ်ဗားရှင်း",
