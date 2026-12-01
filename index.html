@@ -256,6 +256,12 @@ padding:25px;
 
 }
 
+
+.language{display:flex;align-items:center;gap:8px}
+.lang-btn{border:0;background:transparent;color:#cbd5e1;padding:7px 5px;border-radius:6px;cursor:pointer;font:inherit;font-size:14px}
+.lang-btn.active{background:#fbbf24;color:#111827;font-weight:700}
+.lang-btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
 </style>
 </head>
 
@@ -270,14 +276,16 @@ padding:25px;
 </div>
 
 <div class="menu">
-<a href="#">Home</a>
-<a href="#downloads">Product</a>
-<a href="#company">Company</a>
-<a href="privacy.html">Legal</a>
+<a href="#" data-i18n="navHome">Home</a>
+<a href="#downloads" data-i18n="navProduct">Product</a>
+<a href="#company" data-i18n="navCompany">Company</a>
+<a href="privacy.html" data-i18n="navLegal">Legal</a>
 </div>
 
-<div class="language">
-🇬🇧 EN | 🇲🇲 MM
+<div class="language" role="group" aria-label="Select language">
+<button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">🇬🇧 EN</button>
+<span aria-hidden="true">|</span>
+<button type="button" class="lang-btn" data-lang="my" aria-pressed="false">🇲🇲 MM</button>
 </div>
 
 </div>
@@ -291,16 +299,15 @@ padding:25px;
 <div class="hero-content">
 
 <h1>
-IT World Applications
+<span data-i18n="heroTitle">IT World Applications</span>
 </h1>
 
 <p>
-Download official IT World applications for Mobile, Desktop and Web platforms.
-Available for Android, iPhone, Windows, macOS, Linux and Portable Web Application.
+<span data-i18n="heroDescription">Download official IT World applications for Mobile, Desktop and Web platforms. Available for Android, iPhone, Windows, macOS, Linux and Portable Web Application.</span>
 </p>
 
 <a href="#downloads" class="download-btn">
-Download Applications
+<span data-i18n="downloadApps">Download Applications</span>
 </a>
 
 </div>
@@ -315,30 +322,28 @@ Download Applications
 <div class="company-box">
 
 <h2>
-About IT World Jersey
+<span data-i18n="aboutTitle">About IT World Jersey</span>
 </h2>
 
 <p>
-IT World Jersey provides garment manufacturing, sportswear production,
-custom apparel printing and digital solutions.
-This portal is the official download center for IT World applications.
+<span data-i18n="aboutDescription">IT World Jersey provides garment manufacturing, sportswear production, custom apparel printing and digital solutions. This portal is the official download center for IT World applications.</span>
 </p>
 
 <div class="contact-grid">
 
 <div class="contact-item">
-<h4>Email</h4>
+<h4 data-i18n="email">Email</h4>
 <p>inquiry@itworldjersey.store</p>
 <p>inquiry@itworldjersey.shop</p>
 </div>
 
 <div class="contact-item">
-<h4>Phone</h4>
+<h4 data-i18n="phone">Phone</h4>
 <p>+60 11-2623 8907</p>
 </div>
 
 <div class="contact-item">
-<h4>Website</h4>
+<h4 data-i18n="website">Website</h4>
 <p>itworldjersey.store</p>
 </div>
 
@@ -355,22 +360,22 @@ This portal is the official download center for IT World applications.
 <div class="container">
 
 <h2 class="section-title">
-Mobile Applications
+<span data-i18n="mobileApps">Mobile Applications</span>
 </h2>
 
 <div class="grid">
 
 <div class="card">
 <div class="icon">🤖</div>
-<h3>Android</h3>
-<p>IT World Application for Android devices.</p>
+<h3 data-i18n="android">Android</h3>
+<p><span data-i18n="androidDescription">IT World Application for Android devices.</span></p>
 <a href="#">Download →</a>
 </div>
 
 <div class="card">
 <div class="icon">🍎</div>
-<h3>iPhone & iPad</h3>
-<p>IT World Application for iOS devices.</p>
+<h3 data-i18n="ios">iPhone & iPad</h3>
+<p><span data-i18n="iosDescription">IT World Application for iOS devices.</span></p>
 <a href="#">Download →</a>
 </div>
 
@@ -379,26 +384,26 @@ Mobile Applications
 <br><br>
 
 <h2 class="section-title">
-Desktop Applications
+<span data-i18n="desktopApps">Desktop Applications</span>
 </h2>
 
 <div class="grid">
 
 <div class="card">
 <div class="icon">🪟</div>
-<h3>Windows</h3>
+<h3 data-i18n="windows">Windows</h3>
 <a href="#">Download →</a>
 </div>
 
 <div class="card">
 <div class="icon">🍏</div>
-<h3>macOS</h3>
+<h3 data-i18n="macos">macOS</h3>
 <a href="#">Download →</a>
 </div>
 
 <div class="card">
 <div class="icon">🐧</div>
-<h3>Linux</h3>
+<h3 data-i18n="linux">Linux</h3>
 <a href="#">Download →</a>
 </div>
 
@@ -407,21 +412,21 @@ Desktop Applications
 <br><br>
 
 <h2 class="section-title">
-Web Application
+<span data-i18n="webApp">Web Application</span>
 </h2>
 
 <div class="card">
 
 <div class="icon">🌐</div>
 
-<h3>Portable Web Version</h3>
+<h3 data-i18n="portableWeb">Portable Web Version</h3>
 
 <p>
-Access IT World directly from your browser.
+<span data-i18n="webDescription">Access IT World directly from your browser.</span>
 </p>
 
 <a href="#">
-Open Website →
+<span data-i18n="openWebsite">Open Website →</span>
 </a>
 
 </div>
@@ -435,22 +440,80 @@ Open Website →
 <div class="container footer-wrap">
 
 <div>
-<h3>IT World Jersey</h3>
+<h3 data-i18n="brandName">IT World Jersey</h3>
 <p style="color:#94a3b8;margin-top:10px">
-Garment Manufacturing & Jersey Printing
+<span data-i18n="tagline">Garment Manufacturing & Jersey Printing</span>
 </p>
 </div>
 
 <div class="footer-links">
-<a href="about.html">About</a>
-<a href="privacy.html">Privacy</a>
-<a href="terms.html">Terms</a>
-<a href="contact.html">Contact</a>
+<a href="about.html" data-i18n="footerAbout">About</a>
+<a href="privacy.html" data-i18n="footerPrivacy">Privacy</a>
+<a href="terms.html" data-i18n="footerTerms">Terms</a>
+<a href="contact.html" data-i18n="footerContact">Contact</a>
 </div>
 
 </div>
 
 </footer>
+
+
+<script>
+(function(){
+  const translations = {
+    en: {
+      navHome:"Home",navProduct:"Product",navCompany:"Company",navLegal:"Legal",
+      heroTitle:"IT World Applications",
+      heroDescription:"Download official IT World applications for Mobile, Desktop and Web platforms. Available for Android, iPhone, Windows, macOS, Linux and Portable Web Application.",
+      downloadApps:"Download Applications",aboutTitle:"About IT World Jersey",
+      aboutDescription:"IT World Jersey provides garment manufacturing, sportswear production, custom apparel printing and digital solutions. This portal is the official download center for IT World applications.",
+      email:"Email",phone:"Phone",website:"Website",mobileApps:"Mobile Applications",
+      android:"Android",androidDescription:"IT World Application for Android devices.",
+      ios:"iPhone & iPad",iosDescription:"IT World Application for iOS devices.",
+      desktopApps:"Desktop Applications",windows:"Windows",macos:"macOS",linux:"Linux",
+      webApp:"Web Application",portableWeb:"Portable Web Version",
+      webDescription:"Access IT World directly from your browser.",openWebsite:"Open Website →",
+      brandName:"IT World Jersey",tagline:"Garment Manufacturing & Jersey Printing",
+      footerAbout:"About",footerPrivacy:"Privacy",footerTerms:"Terms",footerContact:"Contact"
+    },
+    my: {
+      navHome:"ပင်မ",navProduct:"ထုတ်ကုန်",navCompany:"ကုမ္ပဏီ",navLegal:"ဥပဒေဆိုင်ရာ",
+      heroTitle:"IT World အက်ပ်များ",
+      heroDescription:"မိုဘိုင်း၊ ကွန်ပျူတာနှင့် ဝဘ်ပလက်ဖောင်းများအတွက် တရားဝင် IT World အက်ပ်များကို ဒေါင်းလုဒ်ရယူနိုင်ပါသည်။ Android၊ iPhone၊ Windows၊ macOS၊ Linux နှင့် ဝဘ်အက်ပ်တို့အတွက် ရရှိနိုင်ပါသည်။",
+      downloadApps:"အက်ပ်များ ဒေါင်းလုဒ်ရယူရန်",aboutTitle:"IT World Jersey အကြောင်း",
+      aboutDescription:"IT World Jersey သည် အဝတ်အထည်ထုတ်လုပ်ခြင်း၊ အားကစားဝတ်စုံထုတ်လုပ်ခြင်း၊ စိတ်ကြိုက်အဝတ်အထည်ပုံနှိပ်ခြင်းနှင့် ဒစ်ဂျစ်တယ်ဝန်ဆောင်မှုများကို ပံ့ပိုးပေးပါသည်။ ဤစာမျက်နှာသည် IT World အက်ပ်များ၏ တရားဝင်ဒေါင်းလုဒ်စင်တာဖြစ်ပါသည်။",
+      email:"အီးမေးလ်",phone:"ဖုန်း",website:"ဝဘ်ဆိုက်",mobileApps:"မိုဘိုင်းအက်ပ်များ",
+      android:"Android",androidDescription:"Android စက်များအတွက် IT World အက်ပ်။",
+      ios:"iPhone နှင့် iPad",iosDescription:"iOS စက်များအတွက် IT World အက်ပ်။",
+      desktopApps:"ကွန်ပျူတာအက်ပ်များ",windows:"Windows",macos:"macOS",linux:"Linux",
+      webApp:"ဝဘ်အက်ပ်",portableWeb:"အသုံးပြုနိုင်သော ဝဘ်ဗားရှင်း",
+      webDescription:"ဘရောက်ဇာမှတစ်ဆင့် IT World ကို တိုက်ရိုက်အသုံးပြုနိုင်ပါသည်။",openWebsite:"ဝဘ်ဆိုက်ဖွင့်ရန် →",
+      brandName:"IT World Jersey",tagline:"အဝတ်အထည်ထုတ်လုပ်ခြင်းနှင့် ဂျာစီပုံနှိပ်ခြင်း",
+      footerAbout:"အကြောင်း",footerPrivacy:"ကိုယ်ရေးအချက်အလက်",footerTerms:"စည်းမျဉ်းများ",footerContact:"ဆက်သွယ်ရန်"
+    }
+  };
+  function setLanguage(lang){
+    const selected = translations[lang] ? lang : "en";
+    document.documentElement.lang = selected === "my" ? "my" : "en";
+    document.querySelectorAll("[data-i18n]").forEach(function(el){
+      const key = el.getAttribute("data-i18n");
+      if (translations[selected][key]) el.textContent = translations[selected][key];
+    });
+    document.querySelectorAll(".lang-btn").forEach(function(btn){
+      const active = btn.dataset.lang === selected;
+      btn.classList.toggle("active", active);
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+    try { localStorage.setItem("itwj-language", selected); } catch(e) {}
+  }
+  document.querySelectorAll(".lang-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){ setLanguage(btn.dataset.lang); });
+  });
+  let saved = "en";
+  try { saved = localStorage.getItem("itwj-language") || "en"; } catch(e) {}
+  setLanguage(saved);
+})();
+</script>
 
 </body>
 </html>
