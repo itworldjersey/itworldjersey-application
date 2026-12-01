@@ -286,6 +286,20 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
 .primary-store{border-color:#b88918;background:#171b26}
 @media(max-width:768px){.mobile-platforms{grid-template-columns:1fr}.platform-card{padding:22px}.store-link strong{font-size:13px}}
 
+
+/* Official-style Google Play badge based on the supplied reference */
+.platform-heading{min-height:70px}
+.platform-icon,.store-mark{display:none!important}
+.store-link{padding:15px 17px}
+.store-link>span{display:grid;gap:4px}
+.google-play-badge{display:flex;align-items:center;gap:18px;width:min(100%,390px);min-height:112px;padding:13px 20px;background:#000;border:2px solid #a6a6a6;border-radius:17px;color:#fff;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.2);transition:transform .2s,border-color .2s}
+.google-play-badge:hover{transform:translateY(-2px);border-color:#fff}
+.google-play-mark{width:48px;height:56px;flex:0 0 48px}
+.google-play-copy{display:flex;flex-direction:column;justify-content:center;min-width:0;line-height:1}
+.google-play-kicker{font-size:clamp(12px,2vw,17px);font-weight:500;letter-spacing:.01em;margin-bottom:5px}
+.google-play-name{font-size:clamp(25px,4vw,39px);font-weight:500;letter-spacing:-.055em;white-space:nowrap}
+@media(max-width:768px){.google-play-badge{width:100%;min-height:94px;padding:11px 15px;gap:14px}.google-play-mark{width:42px;height:50px;flex-basis:42px}.google-play-name{font-size:clamp(24px,7vw,34px)}}
+
 </style>
 </head>
 
@@ -390,28 +404,32 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
 <div class="mobile-platforms">
 <div class="platform-card">
 <div class="platform-heading">
-<span class="platform-icon">🤖</span>
 <div><h3 data-i18n="android">Android</h3><p data-i18n="androidDescription">IT World Application for Android devices.</p></div>
 </div>
 <div class="store-list">
 <div class="store-link unavailable primary-store">
-<span class="store-mark play-mark">↓</span><span><strong data-i18n="downloadNow">Download Now</strong><small data-i18n="websiteApk">Official website APK · Coming soon</small></span>
+<span><strong data-i18n="downloadNow">Download Now</strong><small data-i18n="websiteApk">Official website APK · Coming soon</small></span>
 </div>
-<a class="store-link" href="https://play.google.com/store/apps/details?id=com.itworldjersey.app" target="_blank" rel="noopener noreferrer">
-<span class="store-mark play-mark"><img src="https://cdn.simpleicons.org/googleplay/168447" alt="Google Play" width="23" height="23"></span><span><strong>Get it on Google Play</strong><small data-i18n="googlePlayOfficial">Official Google Play listing</small></span><span class="store-arrow">↗</span>
+<a class="google-play-badge" href="https://play.google.com/store/apps/details?id=com.itworldjersey.app" target="_blank" rel="noopener noreferrer" aria-label="Get it on Google Play">
+<svg class="google-play-mark" viewBox="0 0 60 66" role="img" aria-label="Google Play">
+<path fill="#00A95C" d="M5 2.8C2.9 4 2 6.1 2 9v48c0 2.9.9 5 3 6.2l27-30.2z"/>
+<path fill="#4285F4" d="M5 2.8 32 33 44.5 20.5z"/>
+<path fill="#EA4335" d="M5 63.2 44.5 45.5 32 33z"/>
+<path fill="#FBBC04" d="M44.5 20.5 56 27.1c4.2 2.4 4.2 6.4 0 8.8L44.5 45.5 32 33z"/>
+</svg>
+<span class="google-play-copy"><span class="google-play-kicker">GET IT ON</span><span class="google-play-name">Google Play</span></span>
 </a>
-<div class="store-link unavailable"><span class="store-mark galaxy-mark"><img src="https://cdn.simpleicons.org/samsung/ffffff" alt="Samsung" width="23" height="23"></span><span><strong>Galaxy Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
-<div class="store-link unavailable"><span class="store-mark aptoide-mark"><img src="https://cdn.simpleicons.org/aptoide/ffffff" alt="Aptoide" width="23" height="23"></span><span><strong>Aptoide Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
-<div class="store-link unavailable"><span class="store-mark xiaomi-mark"><img src="https://cdn.simpleicons.org/xiaomi/ffffff" alt="Xiaomi" width="23" height="23"></span><span><strong>GetApps</strong><small data-i18n="xiaomiStore">Xiaomi app store · Coming soon</small></span></div>
+<div class="store-link unavailable"><span><strong>Galaxy Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
+<div class="store-link unavailable"><span><strong>Aptoide Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
+<div class="store-link unavailable"><span><strong>GetApps</strong><small data-i18n="xiaomiStore">Xiaomi app store · Coming soon</small></span></div>
 </div>
 </div>
 <div class="platform-card">
 <div class="platform-heading">
-<span class="platform-icon apple-icon"><img src="https://cdn.simpleicons.org/apple/ffffff" alt="Apple" width="30" height="30"></span>
 <div><h3 data-i18n="ios">iPhone & iPad</h3><p data-i18n="iosDescription">IT World Application for iOS devices.</p></div>
 </div>
 <div class="store-list">
-<div class="store-link unavailable app-store-link"><span class="store-mark apple-mark"><img src="https://cdn.simpleicons.org/appstore/111827" alt="App Store" width="23" height="23"></span><span><strong>Download on the App Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
+<div class="store-link unavailable app-store-link"><span><strong>Download on the App Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
 </div>
 </div>
 </div>
