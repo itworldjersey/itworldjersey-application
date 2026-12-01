@@ -300,6 +300,20 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
 .google-play-name{font-size:clamp(25px,4vw,39px);font-weight:500;letter-spacing:-.055em;white-space:nowrap}
 @media(max-width:768px){.google-play-badge{width:100%;min-height:94px;padding:11px 15px;gap:14px}.google-play-mark{width:42px;height:50px;flex-basis:42px}.google-play-name{font-size:clamp(24px,7vw,34px)}}
 
+
+/* Matching branded store badges */
+.store-badge-wrap{width:100%;max-width:390px}
+.store-badge{display:flex;align-items:center;gap:17px;box-sizing:border-box;width:100%;min-height:104px;padding:13px 19px;background:#000;border:2px solid #a6a6a6;border-radius:17px;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.store-badge.unavailable{opacity:.88}
+.brand-mark{width:47px;height:47px;flex:0 0 47px;display:block}
+.badge-copy{display:flex;flex-direction:column;justify-content:center;min-width:0;line-height:1.05}
+.badge-copy small{font-size:13px;font-weight:500;letter-spacing:.02em;margin-bottom:4px}
+.badge-copy strong{font-size:clamp(24px,4vw,34px);font-weight:600;letter-spacing:-.04em;white-space:nowrap}
+.badge-copy em{font-size:11px;font-style:normal;color:#b8b8b8;margin-top:5px}
+.apple-store-badge .brand-mark{width:43px;height:48px;flex-basis:43px}
+.apple-store-badge .badge-copy strong{font-size:clamp(28px,4vw,36px)}
+@media(max-width:768px){.store-badge-wrap{max-width:100%}.store-badge{min-height:92px;padding:11px 15px;gap:14px}.brand-mark{width:42px;height:42px;flex-basis:42px}.badge-copy strong{font-size:clamp(23px,6.5vw,32px)}}
+
 </style>
 </head>
 
@@ -419,9 +433,24 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
 </svg>
 <span class="google-play-copy"><span class="google-play-kicker">GET IT ON</span><span class="google-play-name">Google Play</span></span>
 </a>
-<div class="store-link unavailable"><span><strong>Galaxy Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
-<div class="store-link unavailable"><span><strong>Aptoide Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
-<div class="store-link unavailable"><span><strong>GetApps</strong><small data-i18n="xiaomiStore">Xiaomi app store · Coming soon</small></span></div>
+<div class="store-badge-wrap">
+<div class="store-badge unavailable" aria-label="Galaxy Store coming soon">
+<svg class="brand-mark galaxy-logo" viewBox="0 0 64 64" role="img" aria-label="Galaxy Store logo"><path fill="#fff" d="M32 3 38.8 23.2 60 16 46.8 33 62 48 40 44.5 32 63 24 44.5 2 48 17.2 33 4 16 25.2 23.2z"/><path fill="#4B59D9" d="M32 13 37 27 51 22 42 34 52 44 38 41 32 53 26 41 12 44 22 34 13 22 27 27z"/></svg>
+<span class="badge-copy"><small>GET IT ON</small><strong>Galaxy Store</strong><em data-i18n="comingSoon">Coming soon</em></span>
+</div>
+</div>
+<div class="store-badge-wrap">
+<div class="store-badge unavailable" aria-label="Aptoide Store coming soon">
+<svg class="brand-mark aptoide-logo" viewBox="0 0 64 64" role="img" aria-label="Aptoide logo"><path fill="#F44336" d="M32 5C17.1 5 5 17.1 5 32s12.1 27 27 27 27-12.1 27-27S46.9 5 32 5Zm0 10a17 17 0 1 1 0 34 17 17 0 0 1 0-34Z"/><path fill="#F44336" d="M27 22h10v20H27z"/><circle cx="32" cy="17" r="5" fill="#F44336"/></svg>
+<span class="badge-copy"><small>GET IT ON</small><strong>Aptoide Store</strong><em data-i18n="comingSoon">Coming soon</em></span>
+</div>
+</div>
+<div class="store-badge-wrap">
+<div class="store-badge unavailable" aria-label="Xiaomi GetApps coming soon">
+<svg class="brand-mark getapps-logo" viewBox="0 0 64 64" role="img" aria-label="Xiaomi GetApps logo"><rect x="3" y="3" width="58" height="58" rx="13" fill="#FF6900"/><path fill="#fff" d="M17 19h8v26h-8zm13 0h17c3 0 5 2 5 5v21h-8V27H30zm0 12h8v14h-8z"/></svg>
+<span class="badge-copy"><small>GET IT ON</small><strong>GetApps</strong><em data-i18n="comingSoon">Coming soon</em></span>
+</div>
+</div>
 </div>
 </div>
 <div class="platform-card">
@@ -429,7 +458,12 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
 <div><h3 data-i18n="ios">iPhone & iPad</h3><p data-i18n="iosDescription">IT World Application for iOS devices.</p></div>
 </div>
 <div class="store-list">
-<div class="store-link unavailable app-store-link"><span><strong>Download on the App Store</strong><small data-i18n="comingSoon">Coming soon</small></span></div>
+<div class="store-badge-wrap">
+<div class="store-badge apple-store-badge unavailable" aria-label="App Store coming soon">
+<svg class="brand-mark apple-logo" viewBox="0 0 64 64" role="img" aria-label="Apple logo"><path fill="#fff" d="M45.7 34.1c.1 10.2 8.9 13.6 9 13.7-.1.2-1.4 4.7-4.6 9.3-2.8 4-5.7 8-10.2 8.1-4.4.1-5.8-2.6-10.8-2.6s-6.6 2.5-10.8 2.7c-4.3.2-7.6-4.3-10.4-8.3-5.7-8.2-10-23.1-4.1-33.2 2.9-5 8.1-8.2 13.7-8.3 4.3-.1 8.4 2.9 11 2.9 2.6 0 7.5-3.6 12.7-3.1 2.2.1 8.4.9 12.4 6.7-.3.2-7.4 4.3-7.3 12.1ZM38.1 11.2C40.4 8.5 42 4.8 41.6 1c-3.3.1-7.3 2.2-9.7 4.9-2.1 2.4-4 6.1-3.5 9.7 3.7.3 7.5-1.8 9.7-4.4Z"/></svg>
+<span class="badge-copy"><small>Download on the</small><strong>App Store</strong><em data-i18n="comingSoon">Coming soon</em></span>
+</div>
+</div>
 </div>
 </div>
 </div>
