@@ -337,6 +337,16 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
 .web-open-badge-v2:hover{border-color:#fbbf24}
 @media(max-width:768px){.web-version-actions{grid-template-columns:1fr}.web-brand-logo{width:56px;height:56px;flex-basis:56px}}
 
+
+.site-footer{border-top:1px solid rgba(255,255,255,.1);padding:30px 0 26px;background:#080d18;text-align:center}
+.site-footer-inner{display:flex;flex-direction:column;align-items:center;gap:15px}
+.footer-brand{font-size:17px;font-weight:800;letter-spacing:.07em;color:#fff}
+.legal-footer-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 10px;color:#cbd5e1;font-size:13px}
+.legal-footer-links span:not(.footer-separator){white-space:nowrap}
+.footer-separator{color:#64748b}
+.footer-copyright{font-size:12px;color:#94a3b8}
+@media(max-width:480px){.site-footer{padding:25px 12px}.legal-footer-links{gap:7px 8px;font-size:12px}.footer-brand{font-size:15px}.footer-copyright{line-height:1.6}}
+
 </style>
 </head>
 
@@ -546,26 +556,22 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
 
 </section>
 
-<footer class="footer">
-
-<div class="container footer-wrap">
-
-<div>
-<h3 data-i18n="brandName">IT World Jersey</h3>
-<p style="color:#94a3b8;margin-top:10px">
-<span data-i18n="tagline">Garment Manufacturing & Jersey Printing</span>
-</p>
+<footer class="footer site-footer">
+<div class="container site-footer-inner">
+<div class="footer-brand">⚽ IT WORLD JERSEY</div>
+<nav class="legal-footer-links" aria-label="Legal policies">
+<span>Legal</span>
+<span class="footer-separator">-</span>
+<span>Cookie Policy</span>
+<span class="footer-separator">-</span>
+<span>Disclaimer</span>
+<span class="footer-separator">-</span>
+<span>Privacy Policy</span>
+<span class="footer-separator">-</span>
+<span>Terms &amp; Conditions</span>
+</nav>
+<div class="footer-copyright">© 2026 IT WORLD JERSEY. All Rights Reserved.</div>
 </div>
-
-<div class="footer-links">
-<a href="about.html" data-i18n="footerAbout">About</a>
-<a href="privacy.html" data-i18n="footerPrivacy">Privacy</a>
-<a href="terms.html" data-i18n="footerTerms">Terms</a>
-<a href="contact.html" data-i18n="footerContact">Contact</a>
-</div>
-
-</div>
-
 </footer>
 
 
