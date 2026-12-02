@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="my">
 <head>
@@ -87,12 +87,6 @@ body {
 .speed-dot.slow { background: #ff9f0a; }
 .speed-dot.bad { background: #ff453a; }
 .connection-icon { font-size: 10px; }
-.ip-address {
-  color: rgba(255,255,255,0.4);
-  font-size: 10px;
-  font-family: 'SF Mono', Monaco, monospace;
-  letter-spacing: 0.5px;
-}
 @keyframes pulse {
   0%, 100% { opacity: 1; transform: scale(1); }
   50% { opacity: 0.4; transform: scale(0.8); }
@@ -117,7 +111,6 @@ body {
   text-shadow: 0 0 30px rgba(255,255,255,0.3);
 }
 
-/* ⭐ Date with dynamic highlight color */
 .login-date {
   font-size: 20px;
   font-weight: 400;
@@ -144,7 +137,6 @@ body {
   color: rgba(255,255,255,0.4);
 }
 
-/* ⭐ Dynamic glowing background for login screen */
 #login-screen::before {
   content: '';
   position: absolute;
@@ -187,7 +179,6 @@ body {
 .login-name {
   color: #fff; font-size: 26px; font-weight: 600;
   margin-bottom: 6px;
-  animation: avatarIn 0.6s ease 0.4s both;
   letter-spacing: 0.5px;
   position: relative;
   z-index: 1;
@@ -212,7 +203,6 @@ body {
   z-index: 1;
 }
 
-/* ⭐ Updated tap hint with dynamic color */
 .login-hint {
   margin-top: 10px;
   animation: avatarIn 0.6s ease 0.5s both;
@@ -314,9 +304,6 @@ body {
       <div class="boot-info-row">
         <span class="connection-icon" id="connection-icon">📶</span>
         <span id="connection-type">WiFi</span>
-        <span>·</span>
-        <span id="ip-address">Loading IP...</span>
-        <span>မှ ဝင်ရောက်လာပါသည်</span>
       </div>
     </div>
   </div>
@@ -346,7 +333,7 @@ body {
   </div>
   <div class="login-name" style="animation:none; opacity:1; transform:scale(1);">IT World</div>
   <div class="login-subtitle" style="animation:none; opacity:1; transform:scale(1); margin-bottom:0;">အိုင်တီကမ္ဘာ မှ ကြိုဆိုပါ၏</div>
-  <div class="redirect-text">Opening https://itworldjersey.shop/home.html  ...</div>
+  <div class="redirect-text" id="redirect-text">Opening itworldjersey.shop/home...</div>
   <div class="login-loading active" style="margin-top:16px;">
     <div class="login-spinner"></div>
   </div>
@@ -356,27 +343,7 @@ body {
 let redirected = false;
 let detectedSpeed = 5;
 let speedMultiplier = 1;
-let userIP = 'Unknown';
-let connectionType = 'WiFi';
 const REDIRECT_URL = 'https://itworldjersey.shop/home.html';
-
-async function getIPAddress() {
-  try {
-    const response = await fetch('https://api.ipify.org?format=json');
-    const data = await response.json();
-    userIP = data.ip;
-    document.getElementById('ip-address').textContent = userIP;
-  } catch (e) {
-    try {
-      const response = await fetch('https://ipapi.co/json/');
-      const data = await response.json();
-      userIP = data.ip;
-      document.getElementById('ip-address').textContent = userIP;
-    } catch (e2) {
-      document.getElementById('ip-address').textContent = 'Local Network';
-    }
-  }
-}
 
 async function detectSpeed() {
   const speedDot = document.getElementById('speed-dot');
@@ -392,18 +359,14 @@ async function detectSpeed() {
     if (downlink && downlink > 0) detectedSpeed = downlink;
     
     if (conn.type === 'wifi') {
-      connectionType = 'WiFi';
       connectionIcon.textContent = '📶';
     } else if (conn.type === 'cellular') {
-      if (effectiveType === '4g') { connectionType = '5G/4G'; connectionIcon.textContent = '📱'; }
-      else if (effectiveType === '3g') { connectionType = '3G'; connectionIcon.textContent = '📱'; }
-      else { connectionType = '2G'; connectionIcon.textContent = '📱'; }
+      if (effectiveType === '4g') { connectionIcon.textContent = '📱'; }
+      else if (effectiveType === '3g') { connectionIcon.textContent = '📱'; }
+      else { connectionIcon.textContent = '📱'; }
     } else {
-      connectionType = 'WiFi';
       connectionIcon.textContent = '📶';
     }
-    
-    connectionTypeEl.textContent = connectionType;
     
     if (effectiveType === '4g' && downlink >= 5) {
       speedMultiplier = 0.4; speedDot.className = 'speed-dot';
@@ -510,7 +473,7 @@ function phaseTwo() {
 }
 
 async function boot() {
-  await Promise.all([getIPAddress(), detectSpeed()]);
+  await detectSpeed();
   await phaseOne();
   await new Promise(r => setTimeout(r, 200));
   await phaseTwo();
@@ -530,7 +493,6 @@ function showLogin() {
   setInterval(updateLoginTime, 1000);
 }
 
-// ⭐ Date with dynamic highlight colors + year 2026
 function updateLoginTime() {
   const now = new Date();
   const h = now.getHours() % 12 || 12;
@@ -540,7 +502,6 @@ function updateLoginTime() {
   const days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
   const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   
-  // ⭐ Dynamic colored date with year 2026
   const dateEl = document.getElementById('login-date');
   dateEl.innerHTML = `
     <span class="date-day">${days[now.getDay()]}</span><span class="date-separator">, </span>
@@ -575,6 +536,9 @@ function doRedirect(e) {
 
     setTimeout(() => {
       window.location.href = REDIRECT_URL;
+      setTimeout(() => {
+        window.location.replace(REDIRECT_URL);
+      }, 3000);
     }, 1500);
   }, 1200);
 }
@@ -591,4 +555,4 @@ boot();
 </html>
 ```
 
-
+ page ✅
