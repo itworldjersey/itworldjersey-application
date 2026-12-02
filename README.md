@@ -17,7 +17,9 @@ Official download page for **IT World Jersey** application.
 
 ---
 
-**Live Website** (GitHub Pages ဖွင့်ပြီးရင်)  
+**Download Website** (GitHub Pages ဖွင့်ပြီးရင်)  
+https://itworldjersey.shop
+
 https://itworldjersey.github.io/itworldjersey-application/
 
 ### Mobile Application link
