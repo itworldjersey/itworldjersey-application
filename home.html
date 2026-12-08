@@ -385,6 +385,98 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
   color: #4b5563;
 }
 
+/* IT World neutral gray + silver + pink theme */
+:root {
+  --page-bg: #808080;
+  --surface: #666666;
+  --surface-deep: #595959;
+  --text-primary: #FFFFFF;
+  --text-secondary: #C0C0C0;
+  --link-color: #FFC0CB;
+  --link-hover: #FF8FAB;
+}
+body {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+nav {
+  background: rgba(82,82,82,.96);
+  border-bottom-color: rgba(255,255,255,.18);
+}
+.menu a,
+.card a,
+.footer-links a,
+.legal-footer-links a {
+  color: var(--link-color);
+}
+.menu a:hover,
+.card a:hover,
+.footer-links a:hover,
+.legal-footer-links a:hover {
+  color: var(--link-hover);
+}
+.hero-content p,
+.company-box p,
+.card p,
+.platform-heading p,
+.store-link small,
+.footer-copyright,
+.legal-footer-links,
+.footer-links {
+  color: var(--text-secondary);
+}
+.company-box,
+.card,
+.platform-card {
+  background: var(--surface);
+  border-color: rgba(255,255,255,.2);
+}
+.contact-item {
+  background: var(--surface-deep);
+  border-color: rgba(255,255,255,.2);
+}
+.store-link {
+  background: var(--surface-deep);
+  border-color: rgba(255,255,255,.22);
+  color: var(--text-primary);
+}
+.store-link a,
+.store-arrow {
+  color: var(--link-color);
+}
+.site-footer {
+  background: #595959;
+  border-top-color: rgba(255,255,255,.2);
+}
+.footer-brand,
+.company-box h2,
+.card h3,
+.platform-heading h3,
+.section-title {
+  color: var(--text-primary);
+}
+.web-open-badge {
+  color: #fff;
+}
+.web-open-badge:hover {
+  border-color: var(--link-color);
+}
+.official-site-link {
+  background: #e5e7eb;
+  color: #1f2937;
+}
+.official-site-link:hover,
+.official-site-link:focus-visible {
+  background: #f3f4f6;
+}
+.download-btn,
+.lang-btn.active {
+  color: #111827;
+}
+:focus-visible {
+  outline-color: var(--link-color);
+}
+
 </style>
 </head>
 
