@@ -352,22 +352,30 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-top: 28px;
-  padding: 18px 26px;
+  gap: 12px;
+  margin-top: 30px;
+  padding: 16px 30px;
   min-width: min(100%, 340px);
-  border: 3px solid #ff7848;
-  color: #22e85b;
-  background: transparent;
+  background: #38bdf8;
+  color: #082f49;
+  font-weight: 700;
   text-decoration: none;
-  font-size: clamp(18px, 4vw, 24px);
-  font-weight: 600;
+  border-radius: 16px;
+  font-size: clamp(18px, 4vw, 22px);
   text-align: center;
+  box-shadow: 0 8px 20px rgba(56,189,248,.18);
   transition: background .2s ease, transform .2s ease;
 }
 .official-site-link:hover,
 .official-site-link:focus-visible {
-  background: rgba(34,232,91,.08);
+  background: #7dd3fc;
   transform: translateY(-2px);
+}
+.browser-icon {
+  width: 23px;
+  height: 23px;
+  flex: 0 0 23px;
+  display: inline-block;
 }
 
 </style>
@@ -419,7 +427,11 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
 </a>
 
 <a class="official-site-link" href="https://itworldjersey.store/app/" target="_blank" rel="noopener noreferrer">
-  <span data-i18n="officialWebsite">Official Website</span>
+  <svg class="browser-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <circle cx="12" cy="12" r="9.25" stroke="currentColor" stroke-width="1.8"/>
+    <path d="M2.9 9h18.2M3.9 16h16.2M12 2.8c2.4 2.5 3.6 5.6 3.6 9.2s-1.2 6.7-3.6 9.2c-2.4-2.5-3.6-5.6-3.6-9.2S9.6 5.3 12 2.8Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+  </svg>
+  <span data-i18n="officialWebsite">Official Website via Browser</span>
 </a>
 
 </div>
@@ -609,7 +621,7 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
       navHome:"Home",navProduct:"Product",navCompany:"Company",navLegal:"Legal",
       heroTitle:"IT World Applications",
       heroDescription:"Download official IT World applications for Mobile, Desktop and Web platforms. Available for Android, iPhone, Windows, macOS, Linux and Portable Web Application.",
-      downloadApps:"Download Applications",officialWebsite:"Official Website",aboutTitle:"About IT World Jersey",
+      downloadApps:"Download Applications",officialWebsite:"Official Website via Browser",aboutTitle:"About IT World Jersey",
       aboutDescription:"IT World Jersey provides garment manufacturing, sportswear production, custom apparel printing and digital solutions. This portal is the official download center for IT World applications.",
       email:"Email",phone:"Phone",website:"Website",mobileApps:"Mobile Applications",
       android:"Android",androidDescription:"IT World Application for Android devices.",downloadNow:"Download Now",websiteApk:"Official website APK",googlePlayOfficial:"Official Google Play listing",comingSoon:"Coming soon",xiaomiStore:"Xiaomi app store · Coming soon",
@@ -624,7 +636,7 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
       navHome:"ပင်မ",navProduct:"ထုတ်ကုန်",navCompany:"ကုမ္ပဏီ",navLegal:"ဥပဒေဆိုင်ရာ",
       heroTitle:"IT World အက်ပ်များ",
       heroDescription:"မိုဘိုင်း၊ ကွန်ပျူတာနှင့် ဝဘ်ပလက်ဖောင်းများအတွက် တရားဝင် IT World အက်ပ်များကို ဒေါင်းလုဒ်ရယူနိုင်ပါသည်။ Android၊ iPhone၊ Windows၊ macOS၊ Linux နှင့် ဝဘ်အက်ပ်တို့အတွက် ရရှိနိုင်ပါသည်။",
-      downloadApps:"အက်ပ်များ ဒေါင်းလုဒ်ရယူရန်",officialWebsite:"တရားဝင်ဝဘ်ဆိုက်",aboutTitle:"IT World Jersey အကြောင်း",
+      downloadApps:"အက်ပ်များ ဒေါင်းလုဒ်ရယူရန်",officialWebsite:"ဘရောက်ဇာမှတစ်ဆင့် တရားဝင်ဝဘ်ဆိုက်",aboutTitle:"IT World Jersey အကြောင်း",
       aboutDescription:"IT World Jersey သည် အဝတ်အထည်ထုတ်လုပ်ခြင်း၊ အားကစားဝတ်စုံထုတ်လုပ်ခြင်း၊ စိတ်ကြိုက်အဝတ်အထည်ပုံနှိပ်ခြင်းနှင့် ဒစ်ဂျစ်တယ်ဝန်ဆောင်မှုများကို ပံ့ပိုးပေးပါသည်။ ဤစာမျက်နှာသည် IT World အက်ပ်များ၏ တရားဝင်ဒေါင်းလုဒ်စင်တာဖြစ်ပါသည်။",
       email:"အီးမေးလ်",phone:"ဖုန်း",website:"ဝဘ်ဆိုက်",mobileApps:"မိုဘိုင်းအက်ပ်များ",
       android:"Android",androidDescription:"Android စက်များအတွက် IT World အက်ပ်။",downloadNow:"ယခု ဒေါင်းလုဒ်ရယူရန်",websiteApk:"တရားဝင်ဝဘ်ဆိုက် APK",googlePlayOfficial:"တရားဝင် Google Play စာမျက်နှာ",comingSoon:"မကြာမီ ရရှိနိုင်ပါမည်",xiaomiStore:"Xiaomi အက်ပ်စတိုး · မကြာမီလာမည်",
