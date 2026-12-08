@@ -385,23 +385,23 @@ a.store-link:hover{border-color:#fbbf24;transform:translateY(-2px)}
   color: #4b5563;
 }
 
-/* IT World neutral gray + silver + pink theme */
+/* IT World dark charcoal + navy + magenta theme */
 :root {
-  --page-bg: #808080;
-  --surface: #666666;
-  --surface-deep: #595959;
+  --page-bg: #1C1C1C;
+  --surface: #292929;
+  --surface-deep: #242424;
   --text-primary: #FFFFFF;
   --text-secondary: #C0C0C0;
-  --link-color: #FFC0CB;
-  --link-hover: #FF8FAB;
+  --link-color: #00008B;
+  --link-hover: #FF00FF;
 }
 body {
   background: var(--page-bg);
   color: var(--text-primary);
 }
 nav {
-  background: rgba(82,82,82,.96);
-  border-bottom-color: rgba(255,255,255,.18);
+  background: rgba(20,20,20,.96);
+  border-bottom-color: rgba(255,255,255,.14);
 }
 .menu a,
 .card a,
@@ -429,54 +429,38 @@ nav {
 .card,
 .platform-card {
   background: var(--surface);
-  border-color: rgba(255,255,255,.2);
+  border-color: rgba(255,255,255,.16);
 }
 .contact-item {
   background: var(--surface-deep);
-  border-color: rgba(255,255,255,.2);
+  border-color: rgba(255,255,255,.16);
 }
 .store-link {
   background: var(--surface-deep);
-  border-color: rgba(255,255,255,.22);
+  border-color: rgba(255,255,255,.18);
   color: var(--text-primary);
 }
 .store-link a,
 .store-arrow {
   color: var(--link-color);
 }
+.store-link:hover,
+.card:hover {
+  border-color: var(--link-hover);
+}
 .site-footer {
-  background: #595959;
-  border-top-color: rgba(255,255,255,.2);
-}
-.footer-brand,
-.company-box h2,
-.card h3,
-.platform-heading h3,
-.section-title {
-  color: var(--text-primary);
-}
-.web-open-badge {
-  color: #fff;
-}
-.web-open-badge:hover {
-  border-color: var(--link-color);
+  background: #141414;
+  border-top-color: rgba(255,255,255,.14);
 }
 .official-site-link {
-  background: #e5e7eb;
-  color: #1f2937;
+  background: #2A2A2A;
+  color: var(--text-primary);
+  border: 1px solid rgba(255,255,255,.2);
 }
 .official-site-link:hover,
 .official-site-link:focus-visible {
-  background: #f3f4f6;
+  background: #383838;
 }
-.download-btn,
-.lang-btn.active {
-  color: #111827;
-}
-:focus-visible {
-  outline-color: var(--link-color);
-}
-
 </style>
 </head>
 
